@@ -60,7 +60,7 @@ walk through either.
 
 - 🎓 Bachelor in **Cybersecurity & Counter-Terrorism**, HENALLUX
 - 🛡️ Former **cybersecurity engineering intern at Alstom** — ran security test sequences on embedded electronic boards (rail)
-- 🧰 Freelance developer since 2023 — automation, scraping and data tooling for clients
+- 🧰 Freelance developer since 2026 — automation, scraping and data tooling for clients
 
 ## Working with me
 

@@ -8,7 +8,7 @@ end. I'm studying Cybersecurity & Counter-Terrorism at HENALLUX, and I like the 
 where **software meets security** — writing tools that hold up when someone pokes at
 them.
 
-📍 Charleroi, Belgium · 🌍 Remote · 📫 nioua.consulting@gmail.com
+📍 Charleroi, Belgium · 🌍 Remote · 📫 younes.nioua@icloud.com
 
 ---
 
@@ -69,4 +69,4 @@ I'm looking for **remote development work** — contract or employed — with a 
 for teams that judge candidates on what they ship rather than on an interview panel.
 Send me a problem and I'll send you back working code.
 
-📫 **nioua.consulting@gmail.com**
+📫 **younes.nioua@icloud.com**
